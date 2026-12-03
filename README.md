@@ -12,9 +12,9 @@ I build free, open-source desktop apps that work offline — no accounts, no clo
 
 Free and offline · Windows, macOS (Apple Silicon), Linux · Rust + iced · Apache-2.0
 
-**[Website](https://mitroshenkov87.github.io/shorashim/)** · **[Test builds](https://github.com/Mitroshenkov87/shorashim/releases/tag/test-2026-12-03d)** · **[Source](https://github.com/Mitroshenkov87/shorashim)** · **[User guide (PDF)](https://github.com/Mitroshenkov87/shorashim/blob/main/docs/Shorashim-User-Guide.pdf)**
+**[Website](https://mitroshenkov87.github.io/shorashim/)** · **[Download](https://github.com/Mitroshenkov87/shorashim/releases/latest)** · **[Source](https://github.com/Mitroshenkov87/shorashim)** · **[User guide (PDF)](https://github.com/Mitroshenkov87/shorashim/blob/main/docs/Shorashim-User-Guide.pdf)**
 
-<sub>The linked builds are test builds, not a production release. So far tested only on Windows; the macOS (Apple Silicon only, no Intel) and Linux (AppImage) builds are provided but have not been tested by us yet. Course content must be checked by a rabbi.</sub>
+<sub>Current production release: v1.1.0. So far tested only on Windows; the macOS (Apple Silicon only, no Intel) and Linux (AppImage) builds are provided but have not been tested by us yet. Course content must be checked by a rabbi.</sub>
 
 ## 🧱 Takumi Anything
 
