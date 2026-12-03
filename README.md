@@ -8,13 +8,13 @@ I build free, open-source desktop apps that work offline — no accounts, no clo
   <img src="https://raw.githubusercontent.com/Mitroshenkov87/shorashim/main/docs/screenshots/temple.webp" alt="Shorashim: the Second Temple in 3D" width="720">
 </a>
 
-**My first released program.** A calm, step-by-step companion for learning the foundations of Judaism and preparing for **giyur** and the **beit din** interview: short lessons on Orthodox, Conservative and Reform tracks, the Jewish calendar, flashcards with spaced repetition, the Ma’alot quiz ladder, a beit din interview trainer, exams — and 22 Jewish objects in 3D you can turn, from the Second Temple to a shofar.
+**My first released program.** A free, offline companion for growing literacy in Judaism: short lessons, the Jewish calendar, flashcards with spaced repetition, the Ma’alot quiz ladder, a beit din interview trainer, 3D clothing of the ages, and Torah scenes you can turn — from the days of Creation to the parting of the sea. One path from Beginning to Talmid; preparing for **giyur** and the **beit din** is a high stage, not the last.
 
 Free and offline · Windows, macOS (Apple Silicon), Linux · Rust + iced · Apache-2.0
 
-**[Website](https://mitroshenkov87.github.io/shorashim/)** · **[Download](https://github.com/Mitroshenkov87/shorashim/releases/latest)** · **[Source](https://github.com/Mitroshenkov87/shorashim)** · **[User guide (PDF)](https://github.com/Mitroshenkov87/shorashim/releases/latest/download/Shorashim-User-Guide.pdf)**
+**[Website](https://mitroshenkov87.github.io/shorashim/)** · **[Test builds](https://github.com/Mitroshenkov87/shorashim/releases/tag/test-2026-12-03c)** · **[Source](https://github.com/Mitroshenkov87/shorashim)** · **[User guide (PDF)](https://github.com/Mitroshenkov87/shorashim/blob/main/docs/Shorashim-User-Guide.pdf)**
 
-<sub>So far tested only on Windows; the macOS and Linux builds are provided but not yet tested. Course content must be checked by a rabbi.</sub>
+<sub>The linked builds are test builds, not a production release. So far tested only on Windows; the macOS (Apple Silicon only, no Intel) and Linux (AppImage) builds are provided but have not been tested by us yet. Course content must be checked by a rabbi.</sub>
 
 ## 🧱 Takumi Anything
 
