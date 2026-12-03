@@ -10,11 +10,11 @@ I build free, open-source desktop apps that work offline — no accounts, no clo
 
 **My first released program.** A free, offline companion for growing literacy in Judaism: short lessons, the Jewish calendar, flashcards with spaced repetition, the Ma’alot quiz ladder, a beit din interview trainer, 3D clothing of the ages, and Torah scenes you can turn — from the days of Creation to the parting of the sea. One path from Beginning to Talmid; preparing for **giyur** and the **beit din** is a high stage, not the last.
 
-Free and offline · Windows, macOS (Apple Silicon), Linux · Rust + iced · Apache-2.0
+Free and offline · Windows, macOS (Apple Silicon), Linux, Android · Rust + iced · Apache-2.0
 
 **[Website](https://mitroshenkov87.github.io/shorashim/)** · **[Download](https://github.com/Mitroshenkov87/shorashim/releases/latest)** · **[Source](https://github.com/Mitroshenkov87/shorashim)** · **[User guide (PDF)](https://github.com/Mitroshenkov87/shorashim/blob/main/docs/Shorashim-User-Guide.pdf)**
 
-<sub>Current production release: v1.1.0. So far tested only on Windows; the macOS (Apple Silicon only, no Intel) and Linux (AppImage) builds are provided but have not been tested by us yet. Course content must be checked by a rabbi.</sub>
+<sub>Current production release: v1.1.0, including an official Android APK (sideload; not a store build). So far tested only on Windows; the macOS (Apple Silicon only, no Intel), Linux (AppImage) and Android builds are provided but have not been tested by us yet. If a debug-signed test APK is already on the phone, uninstall it first (the official APK uses a different key). Course content must be checked by a rabbi.</sub>
 
 ## 🧱 Takumi Anything
 
