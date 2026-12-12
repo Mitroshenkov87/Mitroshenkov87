@@ -30,6 +30,20 @@ Open-source · experimental fork · Rust · MIT OR Apache-2.0
 
 <sub>A prototype or sketch of ideas, provided AS IS, without warranty of any kind. Not made, endorsed or supported by the ArtCraft team.</sub>
 
+## 🎧 VOXPrint AI Audiobook Builder
+
+<a href="https://mitroshenkov87.github.io/voxprint-audiobook-builder/">
+  <img src="https://raw.githubusercontent.com/Mitroshenkov87/voxprint-audiobook-builder/main/docs/media/book-narrated.jpg" alt="VOXPrint AI Audiobook Builder: a book narrated chapter by chapter" width="720">
+</a>
+
+**Turn any book into an audiobook, offline, on your own PC.** Load TXT, FB2, EPUB or Markdown, pick one of 12 ready voices or train your own in a simple step-by-step wizard, and export the finished audiobook. Everything runs locally, with no accounts and no cloud. A full command-line tool is included.
+
+Free and offline · Windows · Rust · Apache-2.0
+
+**[Website](https://mitroshenkov87.github.io/voxprint-audiobook-builder/)** · **[Download](https://github.com/Mitroshenkov87/voxprint-audiobook-builder/releases/latest)** · **[Source](https://github.com/Mitroshenkov87/voxprint-audiobook-builder)**
+
+<sub>Current release: v0.1.0, Windows installer. Narration works without a graphics card, only slower; an NVIDIA card (GeForce RTX 3060 or newer) makes it fast and is needed to train your own voice.</sub>
+
 ## 🛠 Also in the works
 
-**VOXPrint AI Suite** — local AI apps for voice, books, images and video. Early development.
+**VOXPrint AI Suite** — local AI apps for voice, books, images and video. The first one, Audiobook Builder, is out; the rest are in early development.
