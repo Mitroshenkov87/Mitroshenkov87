@@ -51,7 +51,7 @@ Free and offline · Windows, macOS (Apple Silicon), Linux, Android · Rust + ice
   <img src="assets/lumislice/workspace.png" alt="MEAIS Lumislice main window" width="720">
 </a>
 
-**A free, open alternative to CHITUBOX** for resin (MSLA / LCD / DLP) printers: 198 printer profiles, auto-orient, auto supports, hollowing, GPU slicing with CPU fallback, and export to CTB, CBDDLP, Anycubic formats and more. Comes as a desktop app, a command-line tool and an MCP server.
+**A free, open-source slicer** for resin (MSLA / LCD / DLP) printers: 198 printer profiles, auto-orient, auto supports, hollowing, GPU slicing with CPU fallback, and export to CTB, CBDDLP, Anycubic formats and more. Comes as a desktop app, a command-line tool and an MCP server.
 
 <p>
   <img src="assets/lumislice/supports.png" alt="Auto supports" width="356">
