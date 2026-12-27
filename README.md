@@ -66,7 +66,7 @@ Free and open-source · Windows, Linux · Rust · [Apache 2.0-NC](https://no-cla
 
 ## 🧱 TakumiCraft
 
-<a href="https://mitroshenkov87.github.io/takumicraft/">
+<a href="https://takumicraft.apps.grok.bot">
   <img src="https://raw.githubusercontent.com/Mitroshenkov87/takumicraft/main/docs/screenshots/0.8.0-main-dark.png" alt="TakumiCraft 0.8.0 main window" width="720">
 </a>
 
@@ -74,7 +74,7 @@ Free and open-source · Windows, Linux · Rust · [Apache 2.0-NC](https://no-cla
 
 Windows (MSI installer and portable zip) · Rust + egui · [Apache 2.0-NC](https://no-claude.com/) · declauded
 
-**[Website](https://mitroshenkov87.github.io/takumicraft/)** · **[Download v0.8.0](https://github.com/Mitroshenkov87/takumicraft/releases/tag/v0.8.0)** · **[Source](https://github.com/Mitroshenkov87/takumicraft)**
+**[Website](https://takumicraft.apps.grok.bot)** · **[GitHub Pages](https://mitroshenkov87.github.io/takumicraft/)** · **[Download v0.8.0](https://github.com/Mitroshenkov87/takumicraft/releases/tag/v0.8.0)** · **[Source](https://github.com/Mitroshenkov87/takumicraft)**
 
 <sub>Experimental, provided AS IS. Not made, endorsed or supported by the ArtCraft team.</sub>
 
